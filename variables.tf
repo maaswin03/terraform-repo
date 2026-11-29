@@ -53,14 +53,4 @@ variable "account_replication_type" {
   }
 }
 
-# common tags
-variable "common_tags" {
-  type        = map(string)
-  description = "Common tags for the resource"
-
-  validation {
-    condition     = length(var.common_tags) > 0
-    error_message = "Atleast one tag is required"
-  }
-}
 
