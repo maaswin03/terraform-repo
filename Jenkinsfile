@@ -1,6 +1,11 @@
 pipeline {
     agent any
 
+    environment {
+        ARM_USE_MSI = 'true'
+        ARM_SUBSCRIPTION_ID = 'b555fccb-2f58-452f-9d78-8a75dff76199'
+    }
+
     stages {
         stage('terraform format check') {
             steps {
@@ -22,7 +27,7 @@ pipeline {
 
         stage('terraform plan') {
             steps {
-                sh 'terraform plan'
+                sh 'terraform plan -input=false -out=tfplan'
             }
         }
     }
