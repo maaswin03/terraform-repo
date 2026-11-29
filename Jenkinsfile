@@ -4,25 +4,25 @@ pipeline {
     stages {
         stage('terraform format check') {
             steps {
-                terraform fmt
+                sh 'terraform fmt'
             }
         }
 
         stage('terraform init') {
             steps {
-                terraform init
+                sh 'terraform init'
             }
         }
 
         stage('terraform validate') {
             steps {
-                terraform validate
+                sh 'terraform validate'
             }
         }
 
         stage('terraform plan') {
             steps {
-                terraform plan
+                sh 'terraform plan'
             }
         }
     }
