@@ -14,5 +14,5 @@ jobs:
     uses: maaswin03/terraform-repo-github-actions/.github/workflows/terraform.yml@main
 
     with:
-      role-to-assume: need-to-create
+      role-to-assume: arn:aws:iam::590852515231:role/aswin-gaction-role
       aws-region: us-east-1
