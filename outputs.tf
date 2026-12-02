@@ -1,14 +1,4 @@
-output "resource_group_name" {
-  description = "Name of the resource group"
-  value       = azurerm_storage_account.storage_account.resource_group_name
-}
-
-output "storage_account_name" {
-  description = "Name of the storage account"
-  value       = azurerm_storage_account.storage_account.name
-}
-
-output "storage_account_endpoint" {
-  description = "Name of the storage account"
-  value       = azurerm_storage_account.storage_account.primary_blob_endpoint
+output "aws_s3_bucket_name" {
+  description = "Name of the S3 Bucket"
+  value       = aws_s3_bucket.s3-bucket.bucket_domain_name
 }

@@ -1,7 +1,4 @@
-resource "azurerm_storage_account" "storage_account" {
-  name                     = var.storage_account_name
-  resource_group_name      = var.resource_group_name
-  location                 = var.resource_group_location
-  account_tier             = var.account_tier
-  account_replication_type = var.account_replication_type
+# Create a aws S3 Bucket
+resource "aws_s3_bucket" "s3-bucket" {
+  bucket = var.aws_s3_bucket_name
 }

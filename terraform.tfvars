@@ -1,9 +1,1 @@
-resource_group_name = "jenkins-rg"
-
-resource_group_location = "India South Central"
-
-storage_account_name = "aswinstoragejenkins"
-
-account_tier = "Standard"
-
-account_replication_type = "LRS"
+aws_s3_bucket_name = "aswin-s3-bucket-10"
