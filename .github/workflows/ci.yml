@@ -5,6 +5,10 @@ on:
     branches:
       - main
 
+permissions:
+  id-token: write
+  contents: read
+
 jobs:
   terraform:
     uses: maaswin03/terraform-repo-github-actions/.github/workflows/terraform.yml@main
