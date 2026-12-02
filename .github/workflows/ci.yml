@@ -1,0 +1,14 @@
+name: terraform CI/CD
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  terraform:
+    uses: maaswin03/terraform-repo-github-actions/.github/workflows/terraform.yml@main
+
+    with:
+      role-to-assume: need-to-create
+      aws-region: us-east-1
