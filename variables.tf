@@ -8,4 +8,11 @@ variable "aws_s3_bucket_name" {
   }
 }
 
-
+variable "environment" {
+  type        = string
+  description = "Deployment environment"
+  validation {
+    condition     = contains(["dev", "stage", "prod"], var.environment)
+    error_message = "environment must be dev, stage or prod."
+  }
+}
